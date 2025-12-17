@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شلة الأصدقاء | Friends Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">🚀 شلة الأساطير</div>
+        <button id="theme-btn">تبديل النمط</button>
+    </nav>
+
+    <main class="container">
+        <header class="welcome-card">
+            <h1>مرحباً بكم في مقرنا الرقمي 👋</h1>
+            <p id="date-display"></p>
+        </header>
+
+        <div class="grid-layout">
+            <section class="card messages-section">
+                <h2>💬 شات الشلة (محفوظ أونلاين)</h2>
+                <div id="message-list" class="scroll-box">
+                    <p style="text-align:center; color:gray;">جاري تحميل الرسائل...</p>
+                </div>
+                <div class="input-group">
+                    <input type="text" id="user-name" placeholder="اسمك المستعار">
+                    <textarea id="msg-text" placeholder="اكتب رسالتك هنا..." rows="2"></textarea>
+                    <button id="send-btn">إرسال للجميع 🚀</button>
+                </div>
+            </section>
+
+            <section class="card links-section">
+                <h2>🔗 روابط سريعة</h2>
+                <ul class="friends-links">
+                    <li><a href="https://tiktok.com"
+                            target="https://www.tiktok.com/@eldarsh2619?is_from_webapp=1&sender_device=pc">سيرفر
+                            tiktok</a></li>
+                    <li><a href="https://youtube.com" target="_blank">يوتيوب</a></li>
+                    <li><a href="https://facebook.com" target="_blank">جروب الفيسبوك</a></li>
+                </ul>
+            </section>
+        </div>
+    </main>
+
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
